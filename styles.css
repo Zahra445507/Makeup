@@ -1,0 +1,43 @@
+footer p  {
+    text-align: center;
+    font-size: 30px;
+    background-color: lightpink;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+footer{
+    margin-top: 370px;
+    color: black;
+}
+nav {
+    background-color: #ffa9bd;
+    display: flex;
+    padding: 15px;
+    align-items: center;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 200px;
+    margin: 0;
+}
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    transition: 0.30s;
+    font-weight: bold;
+    font-size: 17px;
+    text-transform: uppercase;
+}
+nav ul li a:hover {
+    color: black;
+}
+img {
+    width: 100%;
+}
+body {
+    text-align: center;
+}
